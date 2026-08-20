@@ -27,8 +27,3 @@ Angepasste statische Website für **Gemüse Kebap & Friends** in Berlin-Friedric
 Zum Testen einfach `index.html` im Browser öffnen.
 
 
-## Eigene Bilder eingebaut
-- `images/doener.webp` – Hero-Foto oben auf der Startseite
-- `images/logo.webp` – Bild im Bereich „Über uns“
-
-Die Dateinamen im `images`-Ordner nicht ändern, solange die Pfade in `index.html` nicht ebenfalls angepasst werden.
